@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profitability by SKU — Contribution Margin Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      html, body, #root { height: 100%; }
+      body {
+        margin: 0;
+        padding: 0;
+        background: #F7F8FB;
+        font-family: 'IBM Plex Sans', sans-serif;
+        color: #0F172A;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      @keyframes scalePulse {
+        0%   { box-shadow: 0 0 0px 0px rgba(16,185,129,0.00), 0 1px 3px rgba(15,23,42,0.06); }
+        50%  { box-shadow: 0 0 14px 3px rgba(16,185,129,0.22), 0 1px 3px rgba(15,23,42,0.06); }
+        100% { box-shadow: 0 0 0px 0px rgba(16,185,129,0.00), 0 1px 3px rgba(15,23,42,0.06); }
+      }
+      .scale-pulse { animation: scalePulse 2.4s ease-in-out infinite; }
+
+      @keyframes killPulse {
+        0%   { box-shadow: 0 0 0px 0px rgba(239,68,68,0.00), 0 1px 3px rgba(15,23,42,0.06); }
+        50%  { box-shadow: 0 0 14px 3px rgba(239,68,68,0.22), 0 1px 3px rgba(15,23,42,0.06); }
+        100% { box-shadow: 0 0 0px 0px rgba(239,68,68,0.00), 0 1px 3px rgba(15,23,42,0.06); }
+      }
+      .kill-pulse { animation: killPulse 2.4s ease-in-out infinite; }
+
+      ::-webkit-scrollbar { width: 8px; height: 8px; }
+      ::-webkit-scrollbar-track { background: #F1F5F9; }
+      ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 4px; }
+      ::-webkit-scrollbar-thumb:hover { background: #6366F1; }
+
+      button { font-family: 'IBM Plex Sans', sans-serif; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
